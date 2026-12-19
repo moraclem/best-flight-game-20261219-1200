@@ -1,8 +1,8 @@
 # Thermal Taxi — climb free in rising air, 3 sorties
 
 [![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![rank](https://make.fun/badge/moraclem/best-flight-game-20261219-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![reward](https://make.fun/badge/moraclem/best-flight-game-20261219-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/moraclem/best-flight-game-20261219-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/moraclem/best-flight-game-20261219-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 Entered in the make.fun bounty: https://make.fun/bounty/best-flight-game-20261219-1200
 
